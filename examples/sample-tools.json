@@ -1,0 +1,26 @@
+[
+  {
+    "name": "browser_navigate",
+    "description": "Open a URL in the Cursor IDE browser tab.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "url": { "type": "string", "description": "Absolute https URL" }
+      },
+      "required": ["url"]
+    }
+  },
+  {
+    "name": "k8s_logs",
+    "description": "Fetch recent logs for a Kubernetes pod.",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "namespace": { "type": "string" },
+        "pod": { "type": "string" },
+        "tail": { "type": "integer", "description": "Line count", "default": 100 }
+      },
+      "required": ["namespace", "pod"]
+    }
+  }
+]

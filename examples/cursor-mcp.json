@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "functiongemma": {
+      "command": "python",
+      "args": ["-m", "functiongemma_mcp"],
+      "cwd": "/path/to/functiongemma-mcp-router",
+      "env": {
+        "PYTHONPATH": "/path/to/functiongemma-mcp-router/src",
+        "FUNCTIONGEMMA_BACKEND": "transformers",
+        "FUNCTIONGEMMA_MODEL_ID": "google/functiongemma-270m-it",
+        "HF_TOKEN": "<your-huggingface-token>"
+      }
+    }
+  }
+}
